@@ -221,15 +221,13 @@ Two invalid log entries were identified and skipped without stopping the analysi
 ## 11. Project Structure
 
 ```text
-SecureLog-Analyzer/
+LogSentry-Week2/
 │
-├── logsentry.py
 ├── logsentry_week2.py
 ├── test_logsentry_week2.py
 ├── sample_auth.log
 ├── security_report.csv
 ├── README.md
-├── README_Week2.md
 │
 └── screenshots/
     ├── 06-week2-bruteforce-detection.png
