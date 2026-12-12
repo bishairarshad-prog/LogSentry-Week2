@@ -309,23 +309,6 @@ Automated testing further validates the detection logic and helps ensure that th
 
 This project demonstrates practical Python programming skills and introduces important concepts used in defensive cybersecurity monitoring and security log analysis.
 
-## 16. Project Screenshots
-
-### 16.1 Brute-Force Detection
-![Brute Force Detection](screenshots/06-week2-bruteforce-detection.png)
-
-### 16.2 Top Failed Login IPs
-![Top Failed IPs](screenshots/07-top-failed-ips.png)
-
-### 16.3 Pytest Results
-![Pytest Results](screenshots/08-pytest-results.png)
-
-### 16.4 Password Spraying Tests
-![Password Spraying Tests](screenshots/09-password-spraying-test.png)
-
-### 16.5 CSV Security Report
-![CSV Security Report](screenshots/10-csv-security-report.png)
-
 ---
 
 **Project:** LogSentry – SecureLog Analyzer  
