@@ -246,7 +246,7 @@ LogSentry-Week2/
 
 **Step 1 – Open the Project Folder**
 
-Open the SecureLog-Analyzer project directory in VS Code.
+Open the LogSentry-Week2 project directory in VS Code.
 
 **Step 2 – Install Pytest**
 
